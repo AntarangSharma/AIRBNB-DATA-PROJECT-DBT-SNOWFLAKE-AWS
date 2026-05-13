@@ -1,5 +1,25 @@
 # Airbnb Analytics — dbt + Snowflake
 
+[![dbt](https://img.shields.io/badge/dbt-FF694B?logo=dbt&logoColor=white)](https://www.getdbt.com/)
+[![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?logo=snowflake&logoColor=white)](https://www.snowflake.com/)
+[![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)](#)
+[![uv](https://img.shields.io/badge/uv-DE5FE9?logo=python&logoColor=white)](https://github.com/astral-sh/uv)
+
+## Contents
+
+- [Architecture](#architecture)
+- [Tech Stack](#tech-stack)
+- [Project Structure](#project-structure)
+- [Prerequisites](#prerequisites)
+- [Setup](#setup)
+- [Running the Project](#running-the-project)
+- [Key Models](#key-models)
+- [Roadmap](#roadmap)
+- [Security Note](#security-note)
+
+---
+
 A dbt-powered analytics project transforming raw Airbnb data through a medallion architecture (Bronze → Silver → Gold) inside Snowflake, with SCD Type 2 snapshots for slowly-changing dimensions.
 
 ---
