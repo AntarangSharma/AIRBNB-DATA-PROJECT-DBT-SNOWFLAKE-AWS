@@ -1,4 +1,4 @@
-# Airbnb Analytics — dbt + Snowflake
+# Modular Analytics Warehouse
 
 [![dbt](https://img.shields.io/badge/dbt-FF694B?logo=dbt&logoColor=white)](https://www.getdbt.com/)
 [![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?logo=snowflake&logoColor=white)](https://www.snowflake.com/)
